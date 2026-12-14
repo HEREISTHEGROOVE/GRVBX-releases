@@ -4,13 +4,13 @@ An Android groovebox by ROMO: PULSE drums, NOVA synth, SUB bass, BEATBOX sampler
 
 ## Download
 
-[**ROMO-GRVBX-0.14-beta.apk**](ROMO-GRVBX-0.14-beta.apk) (tap the file, then Download)
+[**ROMO-GRVBX-0.1-beta.apk**](ROMO-GRVBX-0.1-beta.apk) (tap the file, then Download)
 
 1. Open the file on your Android phone.
 2. Android will say it blocks installs from this source. Tap **Settings**, allow installs from your browser or file manager, then go back and install.
 3. Open ROMO GRVBX and allow the microphone when asked (only needed for recording).
 
-Android only, version 0.14 beta. Please tell me your phone model and Android version when you send feedback.
+Android only, version 0.1 beta. Please tell me your phone model and Android version when you send feedback.
 
 ## About this beta
 
