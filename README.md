@@ -13,9 +13,9 @@ A groovebox for Android and Windows by ROMO: PULSE drums, NOVA synth, SUB bass, 
 3. Android will say it blocks installs from this source. Tap **Settings**, allow installs from your browser or file manager, then go back and install.
 4. Open ROMO GRVBX and allow the microphone when asked (only needed for recording).
 
-### Windows, 0.19.3
+### Windows, 0.20.0
 
-[**ROMO-GRVBX-Setup-0.19.3.exe**](ROMO-GRVBX-Setup-0.19.3.exe) (click the file, then Download). For 64-bit Windows 10 and 11. It installs the app and the VST3 plug-in for your DAW.
+[**ROMO-GRVBX-Setup-0.20.0.exe**](ROMO-GRVBX-Setup-0.20.0.exe) (click the file, then Download). For 64-bit Windows 10 and 11. It installs the app and the plug-in for your DAW, as VST3 and CLAP.
 
 1. Open the file. If Windows shows a blue SmartScreen window, click **More info**, then **Run anyway**: the installer is not signed yet.
 2. For the BEATBOX looper, use headphones and press **TEST** once, so your takes sit on the beat.
