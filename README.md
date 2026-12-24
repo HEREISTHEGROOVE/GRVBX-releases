@@ -13,19 +13,19 @@ A groovebox for Android and Windows by ROMO: PULSE drums, NOVA synth, SUB bass, 
 3. Android will say it blocks installs from this source. Tap **Settings**, allow installs from your browser or file manager, then go back and install.
 4. Open ROMO GRVBX and allow the microphone when asked (only needed for recording).
 
-### Windows, 0.24.0
+### Windows, 0.25.1
 
-[**ROMO-GRVBX-Setup-0.24.0.exe**](ROMO-GRVBX-Setup-0.24.0.exe) (click the file, then Download). For 64-bit Windows 10 and 11. It installs the app and the plug-in for your DAW, as VST3 and CLAP.
+[**ROMO-GRVBX-Setup-0.25.1.exe**](ROMO-GRVBX-Setup-0.25.1.exe) (click the file, then Download). For 64-bit Windows 10 and 11. It installs the app and the plug-in for your DAW, as VST3 and CLAP.
 
 1. Open the file. If Windows shows a blue SmartScreen window, click **More info**, then **Run anyway**: the installer is not signed yet.
 2. For the BEATBOX looper, use headphones and press **TEST** once, so your takes sit on the beat.
 
-### macOS, 0.1 beta
+### macOS, 0.11 beta
 
-[**ROMO-GRVBX-0.1-macOS-beta.pkg**](ROMO-GRVBX-0.1-macOS-beta.pkg) (click the file, then Download). For Apple silicon and Intel Macs with macOS 11 or later. It installs the app and the plug-ins for your DAW: Audio Unit, VST3 and CLAP.
+[**ROMO-GRVBX-0.11-macOS-beta.pkg**](ROMO-GRVBX-0.11-macOS-beta.pkg) (click the file, then Download). For Apple silicon and Intel Macs with macOS 11 or later. It installs the app and the plug-ins for your DAW: Audio Unit, VST3 and CLAP.
 
 1. The installer is not signed with an Apple Developer ID yet. Right-click (or Control-click) the file, choose **Open**, then **Open** again. If macOS still refuses, open System Settings > Privacy & Security and choose **Open Anyway**.
-2. This is the first Mac beta. It was built and checked by an automatic test on a build server, so expect rough edges and tell me what you find.
+2. This is an early Mac beta. It was built and checked by an automatic test on a build server, so expect rough edges and tell me what you find.
 
 Please tell me your phone, PC or Mac model and your Android or Windows version when you send feedback.
 
