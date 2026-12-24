@@ -20,7 +20,14 @@ A groovebox for Android and Windows by ROMO: PULSE drums, NOVA synth, SUB bass, 
 1. Open the file. If Windows shows a blue SmartScreen window, click **More info**, then **Run anyway**: the installer is not signed yet.
 2. For the BEATBOX looper, use headphones and press **TEST** once, so your takes sit on the beat.
 
-Please tell me your phone or PC model and your Android or Windows version when you send feedback.
+### macOS, 0.25.0 beta
+
+[**ROMO-GRVBX-0.25.0-macOS-beta.pkg**](ROMO-GRVBX-0.25.0-macOS-beta.pkg) (click the file, then Download). For Apple silicon and Intel Macs with macOS 11 or later. It installs the app and the plug-ins for your DAW: Audio Unit, VST3 and CLAP.
+
+1. The installer is not signed with an Apple Developer ID yet. Right-click (or Control-click) the file, choose **Open**, then **Open** again. If macOS still refuses, open System Settings > Privacy & Security and choose **Open Anyway**.
+2. This is the first Mac beta. It was built and checked by an automatic test on a build server, so expect rough edges and tell me what you find.
+
+Please tell me your phone, PC or Mac model and your Android or Windows version when you send feedback.
 
 ## About this beta
 
