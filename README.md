@@ -13,16 +13,16 @@ A groovebox for Android, Windows and macOS by ROMO: PULSE drums, NOVA synth, SUB
 3. Android will say it blocks installs from this source. Tap **Settings**, allow installs from your browser or file manager, then go back and install.
 4. Open ROMO GRVBX and allow the microphone when asked (only needed for recording).
 
-### Windows, 0.25.3
+### Windows, 0.26.0
 
-[**ROMO-GRVBX-Setup-0.25.3.exe**](ROMO-GRVBX-Setup-0.25.3.exe) (click the file, then Download). For 64-bit Windows 10 and 11. It installs the app and the plug-in for your DAW, as VST3 and CLAP.
+[**ROMO-GRVBX-Setup-0.26.0.exe**](ROMO-GRVBX-Setup-0.26.0.exe) (click the file, then Download). For 64-bit Windows 10 and 11. It installs the app and the plug-in for your DAW, as VST3 and CLAP.
 
 1. Open the file. If Windows shows a blue SmartScreen window, click **More info**, then **Run anyway**: the installer is not signed yet.
 2. For the BEATBOX looper, use headphones and press **TEST** once, so your takes sit on the beat.
 
-### macOS, 0.12 beta
+### macOS, 0.2 beta
 
-[**ROMO-GRVBX-0.12-macOS-beta.pkg**](ROMO-GRVBX-0.12-macOS-beta.pkg) (click the file, then Download). For Apple silicon and Intel Macs with macOS 11 or later. It installs the app and the plug-ins for your DAW: Audio Unit, VST3 and CLAP.
+[**ROMO-GRVBX-0.2-macOS-beta.pkg**](ROMO-GRVBX-0.2-macOS-beta.pkg) (click the file, then Download). For Apple silicon and Intel Macs with macOS 11 or later. It installs the app and the plug-ins for your DAW: Audio Unit, VST3 and CLAP.
 
 1. The installer is not signed with an Apple Developer ID yet. Right-click (or Control-click) the file, choose **Open**, then **Open** again. If macOS still refuses, open System Settings > Privacy & Security and choose **Open Anyway**.
 2. This is an early Mac beta. It was built and checked by an automatic test on a build server, so expect rough edges and tell me what you find.
