@@ -4,11 +4,11 @@ A groovebox for Android, Windows and macOS by ROMO: PULSE drums, NOVA synth, SUB
 
 ## Download
 
-### Android, 0.74 beta
+### Android, 0.8 beta
 
-[**ROMO-GRVBX-0.74-beta.apk**](ROMO-GRVBX-0.74-beta.apk) (tap the file, then Download)
+[**ROMO-GRVBX-0.8-beta.apk**](ROMO-GRVBX-0.8-beta.apk) (tap the file, then Download)
 
-1. If you installed a test version older than 0.11 beta, uninstall it first (those were signed with a different key, so Android will not update over them). 0.11 beta and newer update to 0.74 beta directly.
+1. If you installed a test version older than 0.11 beta, uninstall it first (those were signed with a different key, so Android will not update over them). 0.11 beta and newer update to 0.8 beta directly.
 2. Open the file on your Android phone.
 3. Android will say it blocks installs from this source. Tap **Settings**, allow installs from your browser or file manager, then go back and install.
 4. Open ROMO GRVBX and allow the microphone when asked (only needed for recording).
@@ -28,6 +28,10 @@ A groovebox for Android, Windows and macOS by ROMO: PULSE drums, NOVA synth, SUB
 2. This is an early Mac beta. It was built and checked by an automatic test on a build server, so expect rough edges and tell me what you find.
 
 Please tell me your phone, PC or Mac model and your Android or Windows version when you send feedback.
+
+## Manual
+
+[**ROMO-GRVBX-User-Manual.pdf**](ROMO-GRVBX-User-Manual.pdf), for Android, Windows and macOS.
 
 ## About this beta
 
